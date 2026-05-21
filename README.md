@@ -1,20 +1,34 @@
-# Introduction 
-TODO: Give a short introduction of your project. Let this section explain the objectives or the motivation behind this project. 
+# Home Assignment
 
-# Getting Started
-TODO: Guide users through getting your code up and running on their own system. In this section you can talk about:
-1.	Installation process
-2.	Software dependencies
-3.	Latest releases
-4.	API references
+You will be required to write unit tests and automated tests for a payment application to demonstrate your skills. 
 
-# Build and Test
-TODO: Describe and show how to build your code and run the tests. 
+# Application information 
 
-# Contribute
-TODO: Explain how other users and developers can contribute to make your code better. 
+It’s an small microservice that validates provided Credit Card data and returns either an error or type of credit card application. 
 
-If you want to learn more about creating good readme files then refer the following [guidelines](https://docs.microsoft.com/en-us/azure/devops/repos/git/create-a-readme?view=azure-devops). You can also seek inspiration from the below readme files:
-- [ASP.NET Core](https://github.com/aspnet/Home)
-- [Visual Studio Code](https://github.com/Microsoft/vscode)
-- [Chakra Core](https://github.com/Microsoft/ChakraCore)
+# API Requirements 
+
+API that validates credit card data. 
+
+Input parameters: Card owner, Credit Card number, issue date and CVC. 
+
+Logic should verify that all fields are provided, card owner does not have credit card information, credit card is not expired, number is valid for specified credit card type, CVC is valid for specified credit card type. 
+
+API should return credit card type in case of success: Master Card, Visa or American Express. 
+
+API should return all validation errors in case of failure. 
+
+
+# Technical Requirements 
+
+ - Write unit tests that covers 80% of application 
+ - Write integration tests (preferably using Reqnroll framework) 
+ - As a bonus: 
+    - Create a pipeline where unit tests and integration tests are running with help of Docker. 
+    - Produce tests execution results. 
+
+# Running the  application 
+
+1. Fork the repository
+2. Clone the repository on your local machine 
+3. Compile and Run application Visual Studio 2022.
